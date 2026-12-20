@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor files
+.vscode/
+.idea/
+
+# Temporary and backup files created by the programs
+*.tmp
+*.bak
+
+# Test folder created by file_organizer/create_sample_files.py
+sample_files/

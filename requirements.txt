@@ -1,0 +1,7 @@
+# Needed by web_scraper/scraper.py
+requests>=2.31
+beautifulsoup4>=4.12
+
+# Optional - only for the pie chart (menu option 7) in expense_tracker.
+# Remove the leading "#" to install it together with the rest.
+# matplotlib>=3.7

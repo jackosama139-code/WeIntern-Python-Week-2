@@ -1,0 +1,98 @@
+2026-12-16 08:28:45,168 | INFO    | Organising: /tmp/final_org/sample_files  [LIVE RUN]
+2026-12-16 08:28:45,169 | INFO    | SKIPPED | .hidden_settings (hidden file)
+2026-12-16 08:28:45,169 | INFO    | MOVED | backup.zip -> Others/backup.zip
+2026-12-16 08:28:45,169 | INFO    | MOVED | banner.gif -> Images/banner.gif
+2026-12-16 08:28:45,169 | INFO    | MOVED | budget.xlsx -> Documents/budget.xlsx
+2026-12-16 08:28:45,170 | INFO    | MOVED | data.json -> Code/data.json
+2026-12-16 08:28:45,170 | INFO    | MOVED | favourite_song.mp3 -> Music/favourite_song.mp3
+2026-12-16 08:28:45,170 | INFO    | MOVED | holiday_photo.jpg -> Images/holiday_photo.jpg
+2026-12-16 08:28:45,170 | INFO    | MOVED | index.html -> Code/index.html
+2026-12-16 08:28:45,170 | INFO    | MOVED | lecture_recording.mp4 -> Videos/lecture_recording.mp4
+2026-12-16 08:28:45,171 | INFO    | MOVED | logo.svg -> Images/logo.svg
+2026-12-16 08:28:45,171 | INFO    | MOVED | meeting_notes.txt -> Documents/meeting_notes.txt
+2026-12-16 08:28:45,171 | INFO    | SKIPPED | old_projects (subfolder)
+2026-12-16 08:28:45,171 | INFO    | MOVED | podcast_episode.wav -> Music/podcast_episode.wav
+2026-12-16 08:28:45,171 | INFO    | MOVED | profile_picture.PNG -> Images/profile_picture.PNG
+2026-12-16 08:28:45,171 | INFO    | MOVED | README_no_extension -> Others/README_no_extension
+2026-12-16 08:28:45,172 | INFO    | MOVED | report.docx -> Documents/report.docx
+2026-12-16 08:28:45,172 | INFO    | MOVED | resume.pdf -> Documents/resume.pdf
+2026-12-16 08:28:45,172 | INFO    | MOVED | script.py -> Code/script.py
+2026-12-16 08:28:45,172 | INFO    | MOVED | setup_installer.exe -> Others/setup_installer.exe
+2026-12-16 08:28:45,172 | INFO    | MOVED | styles.css -> Code/styles.css
+2026-12-16 08:28:45,172 | INFO    | MOVED | trailer.mkv -> Videos/trailer.mkv
+2026-12-16 08:28:45,172 | INFO    | 
+2026-12-16 08:28:45,172 | INFO    | ==================================================
+2026-12-16 08:28:45,172 | INFO    | SUMMARY for /tmp/final_org/sample_files
+2026-12-16 08:28:45,172 | INFO    | ==================================================
+2026-12-16 08:28:45,173 | INFO    | Files moved: 19
+2026-12-16 08:28:45,173 | INFO    |   Images     4
+2026-12-16 08:28:45,173 | INFO    |   Documents  4
+2026-12-16 08:28:45,173 | INFO    |   Videos     2
+2026-12-16 08:28:45,173 | INFO    |   Music      2
+2026-12-16 08:28:45,173 | INFO    |   Code       4
+2026-12-16 08:28:45,173 | INFO    |   Others     3
+2026-12-16 08:28:45,173 | INFO    | Renamed because of duplicate names: 0
+2026-12-16 08:28:45,173 | INFO    | Skipped: 2 (subfolders 1, hidden 1, links 0, protected 0, other 0)
+2026-12-16 08:28:45,173 | INFO    | Errors: 0
+2026-12-16 08:28:45,173 | INFO    | ==================================================
+2026-12-16 08:28:45,344 | INFO    | Organising: /tmp/final_org/sample_files  [LIVE RUN]
+2026-12-16 08:28:45,344 | INFO    | SKIPPED | .hidden_settings (hidden file)
+2026-12-16 08:28:45,344 | INFO    | SKIPPED | Code (subfolder)
+2026-12-16 08:28:45,344 | INFO    | SKIPPED | Documents (subfolder)
+2026-12-16 08:28:45,344 | INFO    | MOVED | holiday_photo.jpg -> Images/holiday_photo_1.jpg (renamed: name already taken)
+2026-12-16 08:28:45,344 | INFO    | SKIPPED | Images (subfolder)
+2026-12-16 08:28:45,344 | INFO    | SKIPPED | Music (subfolder)
+2026-12-16 08:28:45,344 | INFO    | SKIPPED | old_projects (subfolder)
+2026-12-16 08:28:45,344 | INFO    | SKIPPED | Others (subfolder)
+2026-12-16 08:28:45,345 | INFO    | MOVED | resume.pdf -> Documents/resume_1.pdf (renamed: name already taken)
+2026-12-16 08:28:45,345 | INFO    | MOVED | script.py -> Code/script_1.py (renamed: name already taken)
+2026-12-16 08:28:45,345 | INFO    | SKIPPED | Videos (subfolder)
+2026-12-16 08:28:45,345 | INFO    | 
+2026-12-16 08:28:45,345 | INFO    | ==================================================
+2026-12-16 08:28:45,345 | INFO    | SUMMARY for /tmp/final_org/sample_files
+2026-12-16 08:28:45,345 | INFO    | ==================================================
+2026-12-16 08:28:45,345 | INFO    | Files moved: 3
+2026-12-16 08:28:45,345 | INFO    |   Images     1
+2026-12-16 08:28:45,345 | INFO    |   Documents  1
+2026-12-16 08:28:45,345 | INFO    |   Code       1
+2026-12-16 08:28:45,345 | INFO    | Renamed because of duplicate names: 3
+2026-12-16 08:28:45,345 | INFO    | Skipped: 8 (subfolders 7, hidden 1, links 0, protected 0, other 0)
+2026-12-16 08:28:45,345 | INFO    | Errors: 0
+2026-12-16 08:28:45,345 | INFO    | ==================================================
+2026-12-20 15:54:39,056 | INFO    | Organising: C:\Users\hp\OneDrive\Desktop\WeIntern_Week2_Python_Assignment\file_organizer\sample_files  [LIVE RUN]
+2026-12-20 15:54:39,059 | INFO    | SKIPPED | .hidden_settings (hidden file)
+2026-12-20 15:54:39,061 | INFO    | MOVED | backup.zip -> Others/backup.zip
+2026-12-20 15:54:39,063 | INFO    | MOVED | banner.gif -> Images/banner.gif
+2026-12-20 15:54:39,065 | INFO    | MOVED | budget.xlsx -> Documents/budget.xlsx
+2026-12-20 15:54:39,067 | INFO    | MOVED | data.json -> Code/data.json
+2026-12-20 15:54:39,068 | INFO    | MOVED | favourite_song.mp3 -> Music/favourite_song.mp3
+2026-12-20 15:54:39,070 | INFO    | MOVED | holiday_photo.jpg -> Images/holiday_photo.jpg
+2026-12-20 15:54:39,072 | INFO    | MOVED | index.html -> Code/index.html
+2026-12-20 15:54:39,074 | INFO    | MOVED | lecture_recording.mp4 -> Videos/lecture_recording.mp4
+2026-12-20 15:54:39,076 | INFO    | MOVED | logo.svg -> Images/logo.svg
+2026-12-20 15:54:39,078 | INFO    | MOVED | meeting_notes.txt -> Documents/meeting_notes.txt
+2026-12-20 15:54:39,078 | INFO    | SKIPPED | old_projects (subfolder)
+2026-12-20 15:54:39,079 | INFO    | MOVED | podcast_episode.wav -> Music/podcast_episode.wav
+2026-12-20 15:54:39,081 | INFO    | MOVED | profile_picture.PNG -> Images/profile_picture.PNG
+2026-12-20 15:54:39,083 | INFO    | MOVED | README_no_extension -> Others/README_no_extension
+2026-12-20 15:54:39,085 | INFO    | MOVED | report.docx -> Documents/report.docx
+2026-12-20 15:54:39,086 | INFO    | MOVED | resume.pdf -> Documents/resume.pdf
+2026-12-20 15:54:39,088 | INFO    | MOVED | script.py -> Code/script.py
+2026-12-20 15:54:39,090 | INFO    | MOVED | setup_installer.exe -> Others/setup_installer.exe
+2026-12-20 15:54:39,091 | INFO    | MOVED | styles.css -> Code/styles.css
+2026-12-20 15:54:39,093 | INFO    | MOVED | trailer.mkv -> Videos/trailer.mkv
+2026-12-20 15:54:39,093 | INFO    | 
+2026-12-20 15:54:39,093 | INFO    | ==================================================
+2026-12-20 15:54:39,094 | INFO    | SUMMARY for C:\Users\hp\OneDrive\Desktop\WeIntern_Week2_Python_Assignment\file_organizer\sample_files
+2026-12-20 15:54:39,094 | INFO    | ==================================================
+2026-12-20 15:54:39,094 | INFO    | Files moved: 19
+2026-12-20 15:54:39,094 | INFO    |   Images     4
+2026-12-20 15:54:39,095 | INFO    |   Documents  4
+2026-12-20 15:54:39,095 | INFO    |   Videos     2
+2026-12-20 15:54:39,095 | INFO    |   Music      2
+2026-12-20 15:54:39,095 | INFO    |   Code       4
+2026-12-20 15:54:39,095 | INFO    |   Others     3
+2026-12-20 15:54:39,096 | INFO    | Renamed because of duplicate names: 0
+2026-12-20 15:54:39,096 | INFO    | Skipped: 2 (subfolders 1, hidden 1, links 0, protected 0, other 0)
+2026-12-20 15:54:39,096 | INFO    | Errors: 0
+2026-12-20 15:54:39,096 | INFO    | ==================================================
